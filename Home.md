@@ -1,0 +1,32 @@
+# 코딩클럽 알고리즘 스터디 Wiki
+
+본 위키는 스터디 운영사항 및 관련 리소스를 정리합니다.
+
+## 스터디 대원칙
+
+1. 질문하는 것은 두려워 하지 말기! => 모르는것을 모른채로 넘어가거나, 잘못 아는게 더 문제!
+2. 코딩실력이 부족하다고 부끄러워 하지 말기! => 배우고 경험하고 직접 해보기 위해 모인 것임!
+3. 적극적으로 참여하기! => 어차피 면접 및 회사취직해서 해야할것을 미리 경험!
+4. 정 민망해서 질문을 못하겠으면, 메일을 보내주던가, 공유된 문서에 질문 바로바로 올리기!!
+5. 언제든 좋은 의견 제시해주기!! 스터디 방향, 스터디 주제, 문제점 등등
+6. 코딩클럽의 취지 => 좋은 문화 장착 및 공유 => 모든 자료는 공개 및 공유 & 후기 꼭 남길 것
+7. 꼭 페북에 짧은 후기라도 남기기, 좋았으면 무엇이 구체적으로 좋았는지!!! 나뻤으면 무엇이 구체적으로 나뻤었는지!!!! ===> 다음 스터디를 위한 피드백
+
+기타 공지사항은 [링크](https://docs.google.com/document/d/1TaZL2teiyPeTlPQvtA4ARmy_wRqycSOPshBL0mOHr5o/edit) 를 참고해주세요.
+
+## 스터디 로드맵
+
+* Under construction
+
+## 스터디 진행현황
+
+| 주차   | 주제           | 문서      |
+|:-----:|-------------| -----|
+| 1주차  |자료구조란 무엇인가?<br>알고리즘이란 무엇인가?<br>배열 / 리스트 / 스택 / 큐| [질문](https://docs.google.com/document/d/1gUzGKr-FikNUYfkfniBoSaC8ezBtKxaNGK7KTbN83kg/edit)<br>[토의내용](https://docs.google.com/document/d/1wewdWZX7tFsoAob57ul6QQKlG0cMMO92uC5FRJTuSIw/edit) |
+| 2주차  | 탐색 / 정렬  |[질문](https://docs.google.com/document/d/1ly0g_EomC5uZ1bEIbVgCN6FXpZxcjcuL5CP2i3tGvbs/edit)<br>[관련코드(자바스크립트)](https://dl.dropboxusercontent.com/u/9544018/codingclub-algorithm/algorithm-codingclub.zip) |
+| 3주차 |              |     |
+| 4주차 |              |     |
+
+## Contact
+
+* 윤지석(코딩클럽 청년샘 2기) : thearclien@gmail.com
