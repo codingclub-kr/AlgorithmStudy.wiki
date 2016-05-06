@@ -3,7 +3,6 @@
 본 위키는 스터디 운영사항 및 관련 리소스를 정리합니다.
 
 ## 스터디 대원칙
-
 1. 질문하는 것은 두려워 하지 말기! => 모르는것을 모른채로 넘어가거나, 잘못 아는게 더 문제!
 2. 코딩실력이 부족하다고 부끄러워 하지 말기! => 배우고 경험하고 직접 해보기 위해 모인 것임!
 3. 적극적으로 참여하기! => 어차피 면접 및 회사취직해서 해야할것을 미리 경험!
@@ -15,11 +14,9 @@
 기타 공지사항은 [링크](https://docs.google.com/document/d/1TaZL2teiyPeTlPQvtA4ARmy_wRqycSOPshBL0mOHr5o/edit) 를 참고해주세요.
 
 ## 스터디 로드맵
-
 * Under construction
 
 ## 스터디 진행현황
-
 | 주차   | 주제           | 문서      |
 |:-----:|-------------| -----|
 | 1주차  |자료구조란 무엇인가?<br>알고리즘이란 무엇인가?<br>배열 / 리스트 / 스택 / 큐| [질문](https://docs.google.com/document/d/1gUzGKr-FikNUYfkfniBoSaC8ezBtKxaNGK7KTbN83kg/edit)<br>[토의내용](https://docs.google.com/document/d/1wewdWZX7tFsoAob57ul6QQKlG0cMMO92uC5FRJTuSIw/edit) |
@@ -27,6 +24,8 @@
 | 3주차 |              |     |
 | 4주차 |              |     |
 
-## Contact
+## Material
+* [상지대학교 컴퓨터정보공학부 자료구조 수업자료(2012학년도)](https://www.dropbox.com/sh/fzcnw99qjsherwn/AACiMtqzF4fm_Luxo9_T3kxWa?dl=0)
 
+## Contact
 * 윤지석(코딩클럽 청년샘 2기) : thearclien@gmail.com
