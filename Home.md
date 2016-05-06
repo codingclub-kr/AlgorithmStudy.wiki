@@ -14,7 +14,13 @@
 기타 공지사항은 [링크](https://docs.google.com/document/d/1TaZL2teiyPeTlPQvtA4ARmy_wRqycSOPshBL0mOHr5o/edit) 를 참고해주세요.
 
 ## 스터디 로드맵
-* Under construction
+1. 자료구조 Overview
+2. 알고리즘 주제별 Overview 및 문제풀이
+  * 알고리즘 적용 / 코드 리뷰 / 페어코딩 / 리펙토링
+3. 코딩 인터뷰 빈출주제 관련 토의
+  * 주제 또는 질문 선정 / 질문에 대한 답변 및 파생질문 고안
+
+자세한 사항은 [스터디 기획문서](https://docs.google.com/document/d/1uYriqIaoiSYlvKmaADsSKGTgU9zh--JuLMeT9p33y9Q/edit) 및 [스터디 접수 페이지(온오프믹스)](http://onoffmix.com/event/66491)를 참고해주세요.
 
 ## 스터디 진행현황
 | 주차   | 주제           | 문서      |
