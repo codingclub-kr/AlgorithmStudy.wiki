@@ -23,16 +23,16 @@
 자세한 사항은 [스터디 기획문서](https://docs.google.com/document/d/1uYriqIaoiSYlvKmaADsSKGTgU9zh--JuLMeT9p33y9Q/edit) 및 [스터디 접수 페이지(온오프믹스)](http://onoffmix.com/event/66491)를 참고해주세요.
 
 ## 스터디 진행현황
-| 주차   | 주제           | 문서      |
-|:-----:|-------------| -----|
-| 1주차  |자료구조란 무엇인가?<br>알고리즘이란 무엇인가?<br>배열 / 리스트 / 스택 / 큐| [질문](https://docs.google.com/document/d/1gUzGKr-FikNUYfkfniBoSaC8ezBtKxaNGK7KTbN83kg/edit)<br>[토의내용](https://docs.google.com/document/d/1wewdWZX7tFsoAob57ul6QQKlG0cMMO92uC5FRJTuSIw/edit) |
-| 2주차  | 탐색 / 정렬  |[질문](https://docs.google.com/document/d/1ly0g_EomC5uZ1bEIbVgCN6FXpZxcjcuL5CP2i3tGvbs/edit)<br>[관련코드(자바스크립트)](https://dl.dropboxusercontent.com/u/9544018/codingclub-algorithm/algorithm-codingclub.zip) |
+| 주차   | 주제         | 문서 | 참고자료 |
+|:-----:|-------------|-----|-------|
+| 1주차  |자료구조란 무엇인가?<br>알고리즘이란 무엇인가?<br>배열 / 리스트 / 스택 / 큐| [질문](https://docs.google.com/document/d/1gUzGKr-FikNUYfkfniBoSaC8ezBtKxaNGK7KTbN83kg/edit)<br>[토의내용](https://docs.google.com/document/d/1wewdWZX7tFsoAob57ul6QQKlG0cMMO92uC5FRJTuSIw/edit) | |
+| 2주차  | 탐색 / 정렬  |[질문](https://docs.google.com/document/d/1ly0g_EomC5uZ1bEIbVgCN6FXpZxcjcuL5CP2i3tGvbs/edit) [토의내용](https://docs.google.com/document/d/1O02Kg40ctSJH2TvmkHFTESeLP_KF3-PKo4G1yEzs9x8/edit?usp=sharing)<br>[관련코드(자바스크립트)](https://dl.dropboxusercontent.com/u/9544018/codingclub-algorithm/algorithm-codingclub.zip) | [Slide](http://mclab.silla.ac.kr/lecture/201301/ds/ds_lecture_09.pdf)
 | 3주차 |              |     |
 | 4주차 |              |     |
 
 ## Material
 * [상지대학교 컴퓨터정보공학부 자료구조 수업자료(2012학년도)](https://www.dropbox.com/sh/fzcnw99qjsherwn/AACiMtqzF4fm_Luxo9_T3kxWa?dl=0)
-* [Visualgo](http://visualgo.net) : 알고리즘 시각화
+* [Visualgo](http://visualgo.net) : 알고리즘 개념을 시각화하여 보여줌
 
 ## Contact
 * 윤지석(코딩클럽 청년샘 2기) : thearclien@gmail.com
