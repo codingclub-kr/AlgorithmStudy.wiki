@@ -26,13 +26,20 @@
 | 주차   | 주제         | 문서 | 참고자료 |
 |:-----:|-------------|-----|-------|
 | 1주차  |자료구조란 무엇인가?<br>알고리즘이란 무엇인가?<br>배열 / 리스트 / 스택 / 큐| [질문](https://docs.google.com/document/d/1gUzGKr-FikNUYfkfniBoSaC8ezBtKxaNGK7KTbN83kg/edit)<br>[토의내용](https://docs.google.com/document/d/1wewdWZX7tFsoAob57ul6QQKlG0cMMO92uC5FRJTuSIw/edit) | |
-| 2주차  | 탐색 / 정렬  |[질문](https://docs.google.com/document/d/1ly0g_EomC5uZ1bEIbVgCN6FXpZxcjcuL5CP2i3tGvbs/edit) [토의내용](https://docs.google.com/document/d/1O02Kg40ctSJH2TvmkHFTESeLP_KF3-PKo4G1yEzs9x8/edit?usp=sharing)<br>[관련코드(자바스크립트)](https://dl.dropboxusercontent.com/u/9544018/codingclub-algorithm/algorithm-codingclub.zip) | [Slide](http://mclab.silla.ac.kr/lecture/201301/ds/ds_lecture_09.pdf)
+| 2주차  | 탐색 / 정렬  |[질문](https://docs.google.com/document/d/1ly0g_EomC5uZ1bEIbVgCN6FXpZxcjcuL5CP2i3tGvbs/edit) [토의내용](https://docs.google.com/document/d/1O02Kg40ctSJH2TvmkHFTESeLP_KF3-PKo4G1yEzs9x8/edit?usp=sharing)<br>[관련코드(자바스크립트)](https://dl.dropboxusercontent.com/u/9544018/codingclub-algorithm/algorithm-codingclub.zip) | [Overview Slide](http://mclab.silla.ac.kr/lecture/201301/ds/ds_lecture_09.pdf)<br>[Overview Slide2](https://github.com/codingclub-kr/AlgorithmStudy/blob/resources/알고리즘_점근적표기법+logN.pptx?raw=true)<br>[점근적표기법(Big-O표기법) + log(2)N과 logN에 대하여](https://github.com/codingclub-kr/AlgorithmStudy/blob/resources/알고리즘_버블,%20선택,%20삽입,%20합병,%20퀵,%20Radix(기수).pptx?raw=true)<br>[퀵정렬이 NlogN이 되는 이유](http://www.soulfree.net/230)
 | 3주차 |              |     |
 | 4주차 |              |     |
 
 ## Material
+### 자료구조 및 알고리즘 개념 관련
 * [상지대학교 컴퓨터정보공학부 자료구조 수업자료(2012학년도)](https://www.dropbox.com/sh/fzcnw99qjsherwn/AACiMtqzF4fm_Luxo9_T3kxWa?dl=0)
 * [Visualgo](http://visualgo.net) : 알고리즘 개념을 시각화하여 보여줌
+  * Visualgo에 대한 이고잉님의 소개영상(생활코딩) : [링크](http://youtu.be/k0GHDQ0pqXY)
+
+### 문제해결(코딩) 관련
+* [helloworld](http://tryhelloworld.co.kr) : 다양한 코스에 대한 동영상 강의 및 코딩실습
+* [HackerRank](https://www.hackerrank.com) : 코딩문제 연습 [알고리즘, SQL, 인공지능, 보안, 자료구조, DB, 루비/파이썬/자바/C++, 정규표현식, 리눅스쉘], 여러 미국 대기업 테크인터뷰 진행
+* [hashcode](http://hashcode.co.kr) : 개발자를 대상으로 한 한국어 Q&A 서비스
 
 ## Contact
 * 윤지석(코딩클럽 청년샘 2기) : thearclien@gmail.com
